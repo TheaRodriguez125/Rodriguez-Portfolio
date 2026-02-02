@@ -1,0 +1,119 @@
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #efede6;
+  padding: 60px 0px;
+}
+
+.skills-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.skills-description {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+.skills-column-grid {
+  display: grid;
+  grid-template-columns: 320px 320px 320px;
+  column-gap: 40px;
+}
+
+.skills-row-grid {
+  padding: 20px;
+  border: 1px solid #d5cfc3;
+  border-radius: 15px;
+  background-color: #fafaf8;
+  transition: box-shadow 0.15s;
+}
+
+.skills-row-grid:hover {
+  box-shadow: 0px 10px 30px #d5cfc3c4;
+}
+
+.skills-info-title {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 0px 0px 20px;
+}
+
+.single-skills-section p {
+  font-size: 14px;
+  margin: 0px 0px 10px;
+}
+
+.skills-percent-row {
+  display: grid;
+  grid-template-columns: 1fr 30px;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.skills-percent-row p {
+  margin: 0;
+}
+
+.skills-percent-container {
+  width: 100%;
+  height: 15px;
+  border: 1px solid #d5cfc3;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.skills-percent-rate {
+  width: var(--percent);
+  height: 100%;
+  border: 1px solid #d5cfc3;
+  background-color: #d5cfc3;
+}
+
+/* .skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 8px;
+  margin-top: 20px;
+}
+
+.skills-row p {
+  font-size: 12px;
+  background-color: #fafaf8;
+  padding: 3px 6px;
+  border: 1px solid #d5cfc3;
+  border-radius: 10px;
+  margin: 0px 0px 10px;
+  transition: background-color 0.15s;
+}
+
+.skills-row p:hover {
+  background-color: #efede6;
+} */
+
+@media (max-width: 1150px) {
+  .skills-description {
+    max-width: 800px;
+    margin-left: 35px;
+    margin-right: 35px;
+    line-height: 35px;
+    text-align: center;
+  }
+
+  .skills-column-grid {
+    grid-template-columns: 320px 320px;
+    row-gap: 40px;
+    margin: 0px 35px;
+  }
+}
+
+@media (max-width: 750px) {
+  .skills-column-grid {
+    grid-template-columns: 320px;
+  }
+}

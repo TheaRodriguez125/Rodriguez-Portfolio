@@ -1,0 +1,125 @@
+.get-in-touch-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #efede6;
+  padding: 60px;
+}
+
+.get-in-touch-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.get-in-touch-description {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 80px;
+}
+
+.get-in-touch-column-grid {
+  display: grid;
+  grid-template-columns: 400px 400px;
+  column-gap: 40px;
+}
+
+.connect-container p {
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  line-height: 30px;
+}
+
+.connect-row {
+  display: flex;
+  margin-top: -10px;
+}
+
+.connect-row a {
+  background-color: #a1998f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  transition: background-color 0.15s;
+}
+
+.connect-row a:hover {
+  background-color: #676668;
+}
+
+.connect-row img {
+  width: 20px;
+}
+
+.message-container label {
+  font-size: 16px;
+}
+
+.message-container input,
+.message-container textarea {
+  font-family: raleway;
+  color: #676668;
+  background-color: #fafaf8;
+  width: 95%;
+  font-size: 16px;
+  padding: 8px;
+  margin: 8px 0px 15px 0px;
+  border: 1px solid #d5cfc3;
+  border-radius: 5px;
+}
+
+.message-container textarea {
+  height: 100px;
+  margin: 8px 0px 25px 0px;
+  display: block;
+}
+
+.message-container input::placeholder,
+.message-container textarea::placeholder {
+  color: #a1938f;
+}
+
+.message-container input:focus,
+.message-container textarea:focus {
+  border: 1px solid #a1998f;
+  box-shadow: inset 1px 1px 2px #a1998f9f;
+  outline: none;
+}
+
+.message-container button {
+  font-size: 16px;
+  background-color: #a1998f;
+  color: #fafaf8;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.message-container button:hover {
+  background-color: #bbb1a6;
+}
+
+@media (max-width: 950px) {
+  .get-in-touch-description {
+    max-width: 800px;
+    /* margin-left: 35px;
+    margin-right: 35px; */
+    margin-bottom: 40px;
+    line-height: 35px;
+    text-align: center;
+  }
+
+  .get-in-touch-column-grid {
+    grid-template-columns: 1fr;
+    row-gap: 60px;
+    /* margin: 0px 35px; */
+  }
+}

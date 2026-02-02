@@ -1,0 +1,139 @@
+.experience-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fafaf8;
+  padding: 60px 0px;
+}
+
+.experience-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.experience-description {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+.experience-column-grid {
+  display: grid;
+  grid-template-columns: 40px auto;
+  margin-bottom: 50px;
+}
+
+.experience-timeline {
+  border-left: 2px solid #d5cfc3;
+  position: relative;
+}
+
+.timeline-circle {
+  height: 20px;
+  width: 20px;
+  border-radius: 10px;
+  background-color: #d5cfc3;
+  position: sticky;
+  top: 200px;
+  transform: translateX(-50%);
+}
+
+.experience-card {
+  background-color: #efede6;
+  border: 1px solid #d5cfc3;
+  border-radius: 15px;
+  padding: 40px;
+  transition: box-shadow 0.15s;
+}
+
+.experience-card:hover {
+  box-shadow: 0px 10px 30px #d5cfc3c4;
+}
+
+.experience-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.experience-position {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.experience-company-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.experience-company-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.experience-company {
+  margin: 0;
+  font-weight: bold;
+  color: #a1998f;
+}
+
+.experience-date-row {
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #fafaf8;
+  border: 1px solid #d5cfc3;
+  padding: 12px 20px;
+  border-radius: 25px;
+}
+
+.experience-date-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.experience-date {
+  color: #a1998f;
+  margin: 0;
+}
+
+.experience-card ul {
+  margin: 30px 0px 0px;
+  max-width: 1000px;
+}
+
+.experience-card li {
+  line-height: 40px;
+}
+
+@media (max-width: 1250px) {
+  .experience-description {
+    max-width: 800px;
+    margin-left: 40px;
+    margin-right: 40px;
+    line-height: 35px;
+    text-align: center;
+  }
+
+  .experience-column-grid {
+    margin: 0px 35px 50px;
+  }
+}
+
+@media (max-width: 900px) {
+  .experience-info {
+    flex-direction: column;
+    row-gap: 20px;
+  }
+
+  .experience-date-row {
+    background-color: #efede6;
+    border: none;
+    padding: 0;
+  }
+}

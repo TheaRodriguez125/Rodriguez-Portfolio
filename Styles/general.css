@@ -1,0 +1,31 @@
+body {
+  font-family: raleway;
+  font-size: 18px;
+  color: #676663;
+  margin: 0;
+}
+
+.arrow-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  height: 40px;
+  width: 40px;
+  z-index: 100;
+  background-color: #676663;
+  border: 1px solid #fafaf8;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s;
+  cursor: pointer;
+}
+
+.arrow-image {
+  width: 15px;
+}
+
+.arrow-top:hover {
+  background-color: #555554;
+}

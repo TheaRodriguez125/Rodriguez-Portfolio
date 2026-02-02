@@ -1,0 +1,8 @@
+.footer-container {
+  background-color: #676663;
+  color: #fafaf8;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
