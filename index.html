@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Rodriguez Portfolio</title>
+    <link rel="stylesheet" href="Styles/general.css" />
+    <link rel="stylesheet" href="Styles/header.css" />
+    <link rel="stylesheet" href="Styles/aboutme.css" />
+    <link rel="stylesheet" href="Styles/projects.css" />
+    <link rel="stylesheet" href="Styles/skills.css" />
+    <link rel="stylesheet" href="Styles/experience.css" />
+    <link rel="stylesheet" href="Styles/get-in-touch.css" />
+    <link rel="stylesheet" href="Styles/footer.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header id="header" class="header-container">
+      <p class="available-work">Available for work</p>
+      <p>Hi, I&apos;m <span>Thea Rodriguez</span></p>
+      <p>Front &minus; End Website Developer</p>
+      <p class="description-container">
+        I&apos;m a passionate and detail-oriented fresh graduate eager to build
+        modern, responsive, and user-friendly websites. With a solid foundation
+        in HTML, CSS, and JavaScript, and hands-on experience using frameworks
+        like React, I&apos;m dedicated to creating clean, efficient code and
+        intuitive user interfaces.
+      </p>
+      <div>
+        <button
+          class="margin-right"
+          onclick="document.getElementById('projects').scrollIntoView({ behavior: 'smooth' });"
+        >
+          View My Work
+        </button>
+        <button
+          onclick="document.getElementById('get-in-touch').scrollIntoView({ behavior: 'smooth' });"
+        >
+          Get In Touch
+        </button>
+      </div>
+      <p class="arrow-down">&darr;</p>
+    </header>
+
+    <div class="about-me-container">
+      <p class="about-me-title">About Me</p>
+      <div class="profile-grid-column">
+        <img src="Img/img1.jpg" />
+        <div class="profile-grid-row">
+          <img src="Img/img2.jpg" />
+          <img src="Img/img3.jpg" />
+        </div>
+      </div>
+      <p class="about-me-description">
+        I&#39;m Jessica Anthea D. Rodriguez, a graduate with a Bachelor of
+        Science in Computer Engineering from De La Salle
+        University&nbsp;&ndash;&nbsp;Dasmari&ntilde;as. I currently reside in
+        Dasmari&ntilde;as, Cavite, but I&#39;m open to opportunities outside my
+        area. I have a strong interest in front-end development and enjoy
+        transforming ideas into interactive and accessible digital experiences.
+        I value clean design, usability, and continuous learning, and I&#39;m
+        eager to contribute to projects that challenge my creativity and
+        technical skills.
+      </p>
+    </div>
+
+    <div id="projects" class="projects-container">
+      <p class="projects-title">Featured Projects</p>
+      <p class="projects-description">
+        Here are some of my recent works that showcase my skills in design and
+        development
+      </p>
+
+      <div class="projects-column-grid">
+        <div class="single-projects-row-grid">
+          <div class="projects-image-container">
+            <img class="projects-image" src="Img/img3.jpg" />
+          </div>
+          <div class="projects-info">
+            <p class="projects-info-title">Guess My Number!</p>
+            <p class="projects-info-description">
+              An interactive JavaScript game that uses DOM manipulation to provide real-time feedback based on user guesses.
+            </p>
+
+            <div class="skills-used-row">
+              <p>HTML</p>
+              <p>CSS</p>
+              <p>JavaScript</p>
+            
+            </div>
+            <div class="projects-button-column">
+              <button id="project1-demo">
+                <div class="projects-button-icon-container">
+                  <img src="Img/external-link-dark.svg"/>
+                  <div class="projects-button-icon-light">
+                    <img src="Img/external-link-light.svg"/>
+                  </div>
+                </div>
+                <p>Live Demo</p>
+              </button>
+              <button id="project1-code">
+                <div class="projects-button-icon-container">
+                  <img src="Img/github-icon-dark.svg"/>
+                  <div class="projects-button-icon-light">
+                    <img src="Img/github-icon-light.svg"/>
+                  </div>
+                </div>
+                <p>Code</p>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="single-projects-row-grid">
+          <div class="projects-image-container">
+            <img class="projects-image" src="Img/img3.jpg" />
+          </div>
+          <div class="projects-info">
+            <p class="projects-info-title">Pig Game</p>
+            <p class="projects-info-description">
+             A two-player dice game built with JavaScript, featuring DOM manipulation for dynamic score updates and turn-based gameplay.
+            </p>
+            <div class="skills-used-row">
+              <p>HTML</p>
+              <p>CSS</p>
+              <p>JavaScript</p>
+            </div>
+            <div class="projects-button-column">
+              <button id="project2-demo">
+                <div class="projects-button-icon-container">
+                  <img src="Img/external-link-dark.svg"/>
+                  <div class="projects-button-icon-light">
+                    <img src="Img/external-link-light.svg"/>
+                  </div>
+                </div>
+                <p>Live Demo</p>
+              </button>
+              <button id="project2-code">
+                <div class="projects-button-icon-container">
+                  <img src="Img/github-icon-dark.svg"/>
+                  <div class="projects-button-icon-light">
+                    <img src="Img/github-icon-light.svg"/>
+                  </div>
+                </div>
+                <p>Code</p>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="single-projects-row-grid">
+          <div class="projects-image-container">
+            <img class="projects-image" src="Img/img3.jpg" />
+          </div>
+          <div class="projects-info">
+            <p class="projects-info-title">Project 3</p>
+            <p class="projects-info-description">
+              This is the description for Project 3. Made for portfolio
+              purposes.
+            </p>
+            <div class="skills-used-row">
+              <p>React</p>
+              <p>Next.js</p>
+              <p>Tailwind CSS</p>
+              <p>PostgreSQL</p>
+            </div>
+            <div class="projects-button-column">
+              <button id="project3-demo">
+                <div class="projects-button-icon-container">
+                  <img src="Img/external-link-dark.svg"/>
+                  <div class="projects-button-icon-light">
+                    <img src="Img/external-link-light.svg"/>
+                  </div>
+                </div>
+                <p>Live Demo</p>
+              </button>
+              <button id="project3-code">
+                <div class="projects-button-icon-container">
+                  <img src="Img/github-icon-dark.svg"/>
+                  <div class="projects-button-icon-light">
+                    <img src="Img/github-icon-light.svg"/>
+                  </div>
+                </div>
+                <p>Code</p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-container">
+      <p class="skills-title">Skills & Technologies</p>
+      <p class="skills-description">
+        A comprehensive toolkit for building modern web applications
+      </p>
+
+      <div class="skills-column-grid">
+        <div class="skills-row-grid">
+          <p class="skills-info-title">Frontend</p>
+
+          <div class="single-skills-section">
+            <p>HTML&#47;CSS</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 80%;"></div>
+              </div>
+              <p>80&percnt;</p>
+            </div>
+          </div>
+
+          <div class="single-skills-section">
+            <p>Tailwind CSS</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 90%;"></div>
+              </div>
+              <p>90&percnt;</p>
+            </div>
+          </div>
+
+          <div class="single-skills-section">
+            <p>Bootsrap 5</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 50%;"></div>
+              </div>
+              <p>50&percnt;</p>
+            </div>
+          </div>
+
+          <div class="single-skills-section">
+            <p>JavaScript</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 50%;"></div>
+              </div>
+              <p>50&percnt;</p>
+            </div>
+          </div>
+
+          <div class="single-skills-section">
+            <p>TypeScript</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 70%;"></div>
+              </div>
+              <p>70&percnt;</p>
+            </div>
+          </div>
+
+          <div class="single-skills-section">
+            <p>React.JS</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 70%;"></div>
+              </div>
+              <p>70&percnt;</p>
+            </div>
+          </div>
+
+          <div class="single-skills-section">
+            <p>Next.JS</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 70%;"></div>
+              </div>
+              <p>70&percnt;</p>
+            </div>
+          </div>
+
+          
+           
+        </div>
+
+        <div class="skills-row-grid">
+          <p class="skills-info-title">Backend</p>
+
+          <div class="single-skills-section">
+            <p>C&plus;&plus;</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 80%;"></div>
+              </div>
+              <p>80&percnt;</p>
+            </div>
+          </div>    
+
+          <div class="single-skills-section">
+            <p>Python</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 90%;"></div>
+              </div>
+              <p>90&percnt;</p>
+            </div>
+          </div>    
+
+          <div class="single-skills-section">
+            <p>Java</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 40%;"></div>
+              </div>
+              <p>40&percnt;</p>
+            </div>
+          </div>      
+
+          <div class="single-skills-section">
+            <p>PHP</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 60%;"></div>
+              </div>
+              <p>60&percnt;</p>
+            </div>
+          </div>   
+          
+          <div class="single-skills-section">
+            <p>Visual Basic .NET</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 50%;"></div>
+              </div>
+              <p>50&percnt;</p>
+            </div>
+          </div>  
+          
+        </div>
+
+        <div class="skills-row-grid">
+          <p class="skills-info-title">Tools and Others</p>
+
+          <div class="single-skills-section">
+            <p>Git</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 90%;"></div>
+              </div>
+              <p>90&percnt;</p>
+            </div>
+          </div>   
+
+          <div class="single-skills-section">
+            <p>VS Code</p>
+            <div class="skills-percent-row">
+              <div class="skills-percent-container">
+                <div class="skills-percent-rate" style="--percent: 100%;"></div>
+              </div>
+              <p>100&percnt;</p>
+            </div>
+          </div>   
+
+        </div>
+      </div>
+    </div>
+
+    <div class="experience-container">
+      <p class="experience-title">Experience</p>
+      <p class="experience-description">
+        My professional journey in building amazing digital products
+      </p>
+
+      <div class="experience-column-grid">
+        <div class="experience-timeline">
+            <div class="timeline-circle"></div>
+        </div>
+        
+        <div class="experience-card">
+          <div class="experience-info">
+            <div>
+              <p class="experience-position">
+                Front &minus; End Website Developer Intern
+              </p>
+              <div class="experience-company-row">
+                <img class="experience-company-icon" src="Img/work.svg"/>
+                <p class="experience-company">Focus Global Inc.</p>
+              </div>
+            </div>
+            <div class="experience-date-row">
+                <img class="experience-date-icon" src="Img/calendar.svg"/>
+                <p class="experience-date">February 2025 &minus; May 2025</p>
+            </div>
+          </div>
+          <ul>
+            <li>
+             Contributed to the front-end development of version 2.0 of e-commerce websites using Next.js, Tailwind CSS, and TypeScript
+            </li>
+            <li>
+              Built responsive and reusable UI components based on atomic design within a monolithic repository setup.
+            </li>
+            <li>
+              Collaborated in Git-based development workflows (branching, pull requests, and code merging) with task tracking via Linear.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    
+
+    <div id="get-in-touch" class="get-in-touch-container">
+      <p class="get-in-touch-title">Get In Touch</p>
+      <p class="get-in-touch-description">
+        Have a project in mind or just want to chat&#63; Feel free to reach
+        out&#33;
+      </p>
+      <div class="get-in-touch-column-grid">
+        <div class="connect-container">
+          <p>Let's work together</p>
+          <p>
+            I'm always interested in hearing about new projects and
+            opportunities. Whether you have a question or just want to say hi,
+            drop me a message!
+          </p>
+          <p>Connect with me</p>
+          <div class="connect-row">
+            <a href="mailto:thearodriguez@gmail.com" target="_blank">
+              <img src="Img/email-envelope-line-white-icon.svg" />
+            </a>
+
+            <a
+              href="http://linkedin.com/in/jessica-anthea-rodriguez-a1a974352"
+              target="_blank"
+            >
+              <img src="Img/linkedin-app-white-icon.svg" />
+            </a>
+
+            <a href="https://github.com/TheaRodriguez125" target="_blank">
+              <img src="Img/github-white-icon.svg" />
+            </a>
+          </div>
+        </div>
+
+        <form action="https://formspree.io/f/mlglwoko" method="POST" class="message-container">
+          <label>Name</label>
+          <input type="text" name="name" placeholder="Your Name" required/>
+          <label>Email</label>
+          <input type="email" name="email" placeholder="your.email@example.com" required />
+          <label>Message</label>
+          <textarea  name="message" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer-container">
+      <p>&copy; 2026 Thea Rodriguez. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <button class="arrow-top" onclick="document.getElementById('header').scrollIntoView({ behavior: 'smooth' });">
+      <img class="arrow-image" src="Img/arrow-top-direction-white-icon.svg" />
+    </div>
+  </button>
+
+  <script src="script.js"></script>
+  </body>
+</html>
